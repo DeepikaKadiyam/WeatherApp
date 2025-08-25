@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/WeatherForecastApplication/static/css/main.a577f7d0.css",
+    "main.js": "/WeatherForecastApplication/static/js/main.039c4ca0.js",
+    "static/media/weatherlogo.png": "/WeatherForecastApplication/static/media/weatherlogo.b387e9b720edf380f631.png",
+    "static/media/weath.jpg": "/WeatherForecastApplication/static/media/weath.74d40224552850a1a65c.jpg",
+    "static/media/weatherbg.jpg": "/WeatherForecastApplication/static/media/weatherbg.f90218ee59f0442950f7.jpg",
+    "index.html": "/WeatherForecastApplication/index.html",
+    "main.a577f7d0.css.map": "/WeatherForecastApplication/static/css/main.a577f7d0.css.map",
+    "main.039c4ca0.js.map": "/WeatherForecastApplication/static/js/main.039c4ca0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a577f7d0.css",
+    "static/js/main.039c4ca0.js"
+  ]
+}
